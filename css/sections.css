@@ -382,9 +382,29 @@
 .cs.is-paused .cs-fill { animation: none; width: 0; }
 @keyframes csFill { from { width: 0; } to { width: 100%; } }
 
+/* ════════ CERTIFICATIONS & TRAININGS ════════ */
+.cert-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--sp-4); align-items: stretch; }
+.cert-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--surface);
+  color: var(--text);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+  overflow: hidden;           /* full-bleed image */
+  transition: box-shadow var(--transition);
+}
+a.cert-card:hover { box-shadow: var(--shadow-card-hover); }
+.cert-img { display: block; width: 100%; aspect-ratio: 5 / 7; object-fit: cover; object-position: top; background: var(--surface); border-bottom: 1px solid var(--border); }
+.cert-noimg { display: flex; align-items: center; justify-content: center; color: var(--muted); font-size: var(--fs-display); line-height: 1; }
+.cert-body { display: flex; flex-direction: column; gap: var(--sp-2); padding: var(--padding-card); }
+.cert-meta { font-size: var(--fs-sm); color: var(--muted); }
+.cert-title { font-size: var(--fs-base); font-weight: var(--fw-semibold); line-height: var(--lh-heading); color: var(--text); }
+.cert-issuer { font-size: var(--fs-sm); color: var(--muted); }
+
 /* ════════ RESPONSIVE ════════ */
 @media (max-width: 1024px) {
-  .pp-grid { grid-template-columns: repeat(2, 1fr); }
+  .pp-grid, .cert-grid { grid-template-columns: repeat(2, 1fr); }
   .pp-d-main, .pp-d-side { grid-column: 1 / -1; }
 }
 
@@ -402,7 +422,7 @@
   .social-grid { grid-template-columns: 1fr; }
   .pp-row { grid-template-columns: 1fr; }
   .pp-row-text { order: 2; padding-right: 0; }
-  .pp-grid, .pp-d-rgrid, .pp-d-shots { grid-template-columns: 1fr; }
+  .pp-grid, .cert-grid, .pp-d-rgrid, .pp-d-shots { grid-template-columns: 1fr; }
   .pp-d-shots-m { grid-template-columns: repeat(2, 1fr); }
   .cs-viewport { --cs-tiles: 3; }
 }
