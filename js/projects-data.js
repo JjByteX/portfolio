@@ -74,11 +74,11 @@ window.PROJECTS = [
   },
   {
     id: 'codequest-3d', kind: 'grid', title: 'CodeQuest 3D', metric: 'Three.js · JavaScript',
-    summary: 'A first person 3D remake of my 2D coding RPG, playable in the browser.',
-    role: 'Solo project', services: ['2D to 3D remake', 'Game development', 'Accounts and admin tools'],
+    summary: 'A first person 3D remake of our 2D coding RPG, playable in the browser.',
+    role: 'Developer, team of two', services: ['2D to 3D remake', 'Game development', 'Accounts and admin tools'],
     stack: ['Three.js', 'JavaScript', 'HTML / CSS', 'Vercel'],
     about: [
-      'I made a coding game in RPG Maker, then rebuilt it in 3D so anyone can play it in a browser. You walk around a village in first person, talk to the villagers, and answer code questions to help them and bring back the Source crystal.',
+      'My friend and I made a coding game in RPG Maker, then rebuilt it in 3D so anyone can play it in a browser. You walk around a village in first person, talk to the villagers, and answer code questions to help them and bring back the Source crystal.',
       'The questions cover Java, Python, and JavaScript, and the last fight is a quiz against Lord Glitch. Players can make an account, save their progress, and pick a character. A teacher or admin can log in and edit every question and answer without touching any code.'
     ],
     results: ['Playable in any browser, no download', '14 coding questions in three languages', 'Admins edit questions without code', 'Accounts and saved progress for each player'],
@@ -134,13 +134,6 @@ window.PROJECTS = [
     about: ['Handles course enrollment, branch-specific pricing and discounts, installment payment tracking, trainer assignment (lead, co-trainer, guest), and certification records. Designed with full normalization analysis (UNR to 3NF) and intentional denormalization for overdue payment reports.'],
     results: ['Normalization analysis from UNR to 3NF', 'Branch-specific pricing and discounts', 'Installment payment tracking'],
     images: ['assets/images/projects/training-center.png']
-  },
-  {
-    id: 'sales-system', kind: 'grid', title: 'Sales System', metric: 'VB.NET · MySQL',
-    summary: 'An academic sales management system with transactions, inventory tracking, and reporting.',
-    role: 'Academic project', services: ['Database-driven application'], stack: ['VB.NET', 'MySQL', 'XAMPP'],
-    about: ['Core business logic: transaction handling, inventory tracking, and reporting, built to demonstrate database-driven application development.'],
-    images: ['assets/images/projects/sales-system.png']
   },
   {
     id: 'shark-feast', kind: 'grid', title: 'Shark Feast Survival', metric: 'C++',
