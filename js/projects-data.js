@@ -78,11 +78,12 @@ window.PROJECTS = [
     role: 'Solo project', services: ['2D to 3D remake', 'Game development', 'Accounts and admin tools'],
     stack: ['Three.js', 'JavaScript', 'HTML / CSS', 'Vercel'],
     about: [
-      'I rebuilt my RPG Maker game as a first person 3D game on the web. The 30x30 village, eight interiors, the story, the quizzes and the scoring carry over from the original, now on a low poly world with a day and night cycle and weather.',
-      'Villagers ask multiple choice code questions in Java, Python and JavaScript, and the final fight with Lord Glitch is a quiz. Players register an account, save checkpoints, and pick a character. An admin dashboard edits every question, its answers and the explanation shown on a wrong answer. All of it runs as static files, with the game data in JSON and unit tests run with node --test.'
+      'I made a coding game in RPG Maker, then rebuilt it in 3D so anyone can play it in a browser. You walk around a village in first person, talk to the villagers, and answer code questions to help them and bring back the Source crystal.',
+      'The questions cover Java, Python, and JavaScript, and the last fight is a quiz against Lord Glitch. Players can make an account, save their progress, and pick a character. A teacher or admin can log in and edit every question and answer without touching any code.'
     ],
-    results: ['10 maps: one village and nine interiors and cutscenes', '14 quiz questions across three languages', 'Admin dashboard for editing questions', 'Accounts, checkpoints and stats, saved in the browser'],
+    results: ['Playable in any browser, no download', '14 coding questions in three languages', 'Admins edit questions without code', 'Accounts and saved progress for each player'],
     link: { label: 'Play live', url: 'https://codequest3d.vercel.app' },
+    cover: 'assets/images/projects/codequest-3d-cover.jpg',
     images: ['assets/images/projects/codequest-3d-1.jpg','assets/images/projects/codequest-3d-2.jpg','assets/images/projects/codequest-3d-3.jpg','assets/images/projects/codequest-3d-4.jpg','assets/images/projects/codequest-3d-5.jpg','assets/images/projects/codequest-3d-6.jpg','assets/images/projects/codequest-3d-7.jpg','assets/images/projects/codequest-3d-8.jpg','assets/images/projects/codequest-3d-9.jpg']
   },
   {
