@@ -73,6 +73,19 @@ window.PROJECTS = [
     images: ['assets/images/projects/plp-enrollment-1.png','assets/images/projects/plp-enrollment-2.png','assets/images/projects/plp-enrollment-3.png','assets/images/projects/plp-enrollment-4.png','assets/images/projects/plp-admissions-1.png','assets/images/projects/plp-admissions-2.png','assets/images/projects/plp-admissions-3.png','assets/images/projects/plp-admissions-4.png','assets/images/projects/plp-admissions-5.png']
   },
   {
+    id: 'codequest-3d', kind: 'grid', title: 'CodeQuest 3D', metric: 'Three.js · JavaScript',
+    summary: 'A first person 3D remake of my 2D coding RPG, playable in the browser.',
+    role: 'Solo project', services: ['2D to 3D remake', 'Game development', 'Accounts and admin tools'],
+    stack: ['Three.js', 'JavaScript', 'HTML / CSS', 'Vercel'],
+    about: [
+      'I rebuilt my RPG Maker game as a first person 3D game on the web. The 30x30 village, eight interiors, the story, the quizzes and the scoring carry over from the original, now on a low poly world with a day and night cycle and weather.',
+      'Villagers ask multiple choice code questions in Java, Python and JavaScript, and the final fight with Lord Glitch is a quiz. Players register an account, save checkpoints, and pick a character. An admin dashboard edits every question, its answers and the explanation shown on a wrong answer. All of it runs as static files, with the game data in JSON and unit tests run with node --test.'
+    ],
+    results: ['10 maps: one village and nine interiors and cutscenes', '14 quiz questions across three languages', 'Admin dashboard for editing questions', 'Accounts, checkpoints and stats, saved in the browser'],
+    link: { label: 'Play live', url: 'https://codequest3d.vercel.app' },
+    images: ['assets/images/projects/codequest-3d-1.jpg','assets/images/projects/codequest-3d-2.jpg','assets/images/projects/codequest-3d-3.jpg','assets/images/projects/codequest-3d-4.jpg','assets/images/projects/codequest-3d-5.jpg','assets/images/projects/codequest-3d-6.jpg','assets/images/projects/codequest-3d-7.jpg','assets/images/projects/codequest-3d-8.jpg','assets/images/projects/codequest-3d-9.jpg']
+  },
+  {
     id: 'amkor-ims', kind: 'grid', title: 'Amkor IMS Prototype', metric: 'Laravel · React',
     summary: 'An internal management system prototype for Amkor Travel & Tours covering 20 modules across two branches.',
     role: 'Designer and developer', services: ['System design', 'RBAC', 'PDF generation'],
