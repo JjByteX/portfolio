@@ -613,7 +613,14 @@ display: flex;
     display: flex;
     flex-direction: column;
     align-items: flex-start;
+    padding-right: 0;
   }
-  #heroFace { display: none; }
+  /* The robot sits above the hero text on small screens, so it is inside the
+     first screen when the intro robot jumps to it, same as beside the text on desktop. */
+  #heroFace {
+    order: -1;
+    align-self: center;
+    margin-bottom: var(--sp-6);   /* room for the SYS://UNIT_01 label under the frame */
+  }
 }
 

@@ -272,10 +272,15 @@
 
             /* Beat 5: LAUNCH */
             setTimeout(() => {
+              // The face may sit beside the text (desktop) or above it (mobile).
+              // Jump whenever it is displayed and inside the first screen.
+              const faceBox = heroFace ? heroFace.getBoundingClientRect() : null;
               const faceReachable =
                 heroFace &&
-                window.innerWidth > 900 &&
-                window.getComputedStyle(heroFace).display !== 'none';
+                window.getComputedStyle(heroFace).display !== 'none' &&
+                faceBox.width > 0 &&
+                faceBox.bottom > 0 &&
+                faceBox.top < window.innerHeight - 40;
 
               faceReachable ? jumpToHero(robot, heroFace) : dismiss(robot);
             }, 200);
@@ -313,7 +318,11 @@
     const dy = hCY - rCY;
 
     const peakX = dx * 0.35;
-    const peakY = Math.min(-Math.abs(dy) * 0.6, -120) - 60;
+    let peakY = Math.min(-Math.abs(dy) * 0.6, -120) - 60;
+    // Short screens: keep the top of the robot visible at the top of its arc,
+    // but never let the peak drop below the landing spot (it must fall onto the face).
+    const maxUp = -(rCY - rr.height / 2 - 8);
+    peakY = Math.min(Math.max(peakY, maxUp), dy - 20);
 
     robot.animate(
       [

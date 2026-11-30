@@ -138,6 +138,12 @@ body::before {
   transition: transform 0.18s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.2s ease, opacity 0.2s ease;
 }
 
+/* Touch screens have no pointer to follow, so the custom cursor is not drawn */
+@media not all and (pointer: fine) {
+  #cursor-dot,
+  #cursor-ring { display: none; }
+}
+
 body.cursor-hover #cursor-ring  { transform: translate(-50%, -50%) scale(1.5); border-color: var(--accent); }
 body.cursor-click #cursor-dot   { transform: translate(-50%, -50%) scale(0.6); }
 body.cursor-hidden #cursor-dot,
